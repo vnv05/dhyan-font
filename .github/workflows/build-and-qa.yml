@@ -1,0 +1,41 @@
+name: Build & Google Fonts QA
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  fontbakery-qa:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install FontBakery & HarfBuzz
+        run: |
+          sudo apt-get update && sudo apt-get install -y libharfbuzz-bin
+          pip install --upgrade pip fonttools fontbakery[googlefonts]
+
+      - name: Verify HarfBuzz Malayalam Shaping
+        run: |
+          for f in fonts/ttf/*.ttf; do
+            echo "Checking $f"
+            hb-shape "$f" "കേരളം പ്രധാന വാർത്തകൾ എന്റെ നാട്"
+          done
+
+      - name: Run FontBakery Google Fonts Profile
+        run: |
+          fontbakery check-googlefonts fonts/ttf/*.ttf --ghmarkdown qa-report.md || true
+          cat qa-report.md
+
+      - name: Upload QA Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: fontbakery-qa-report
+          path: qa-report.md

@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="k" format="2">
+  <advance width="545"/>
+  <unicode hex="006B"/>
+  <outline>
+    <contour>
+      <point x="169" y="10" type="line"/>
+      <point x="167" y="11" type="line"/>
+      <point x="144" y="12" type="line"/>
+      <point x="144" y="213" type="line"/>
+      <point x="220" y="278" type="line"/>
+      <point x="443" y="-16" type="line"/>
+      <point x="447" y="-17" type="line"/>
+      <point x="455" y="-17" type="line"/>
+      <point x="474" y="-12" type="line"/>
+      <point x="485" y="-6" type="line"/>
+      <point x="493" y="1" type="line"/>
+      <point x="497" y="6" type="line"/>
+      <point x="499" y="12" type="line"/>
+      <point x="498" y="15" type="line"/>
+      <point x="268" y="319" type="line"/>
+      <point x="466" y="489" type="line"/>
+      <point x="473" y="498" type="line"/>
+      <point x="474" y="503" type="line"/>
+      <point x="472" y="506" type="line"/>
+      <point x="463" y="508" type="line"/>
+      <point x="453" y="506" type="line"/>
+      <point x="441" y="502" type="line"/>
+      <point x="427" y="493" type="line"/>
+      <point x="144" y="250" type="line"/>
+      <point x="144" y="737" type="line"/>
+      <point x="142" y="741" type="line"/>
+      <point x="133" y="743" type="line"/>
+      <point x="119" y="740" type="line"/>
+      <point x="100" y="731" type="line"/>
+      <point x="90" y="721" type="line"/>
+      <point x="86" y="713" type="line"/>
+      <point x="86" y="11" type="line"/>
+      <point x="69" y="3" type="line"/>
+      <point x="62" y="-3" type="line"/>
+      <point x="60" y="-8" type="line"/>
+      <point x="62" y="-11" type="line"/>
+      <point x="65" y="-11" type="line"/>
+      <point x="86" y="-12" type="line"/>
+      <point x="88" y="-16" type="line"/>
+      <point x="94" y="-18" type="line"/>
+      <point x="107" y="-16" type="line"/>
+      <point x="119" y="-12" type="line"/>
+      <point x="142" y="-11" type="line"/>
+      <point x="155" y="-7" type="line"/>
+      <point x="165" y="0" type="line"/>
+      <point x="170" y="7" type="line"/>
+    </contour>
+  </outline>
+</glyph>

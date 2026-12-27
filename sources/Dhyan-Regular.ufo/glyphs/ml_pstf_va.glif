@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ml_pstf_va" format="2">
+  <advance width="208"/>
+  <outline>
+    <contour>
+      <point x="182" y="210" type="line"/>
+      <point x="165" y="540" type="line"/>
+      <point x="162" y="543" type="line"/>
+      <point x="157" y="544" type="line"/>
+      <point x="147" y="543" type="line"/>
+      <point x="136" y="539" type="line"/>
+      <point x="125" y="534" type="line"/>
+      <point x="115" y="527" type="line"/>
+      <point x="109" y="520" type="line"/>
+      <point x="107" y="514" type="line"/>
+      <point x="110" y="435" type="line"/>
+      <point x="124" y="186" type="line"/>
+      <point x="127" y="52" type="line"/>
+      <point x="122" y="-63" type="line"/>
+      <point x="107" y="-139" type="line"/>
+      <point x="89" y="-159" type="line"/>
+      <point x="70" y="-163" type="line"/>
+      <point x="21" y="-157" type="line"/>
+      <point x="-34" y="-142" type="line"/>
+      <point x="-82" y="-126" type="line"/>
+      <point x="-122" y="-118" type="line"/>
+      <point x="-140" y="-123" type="line"/>
+      <point x="-158" y="-133" type="line"/>
+      <point x="-165" y="-139" type="line"/>
+      <point x="-169" y="-146" type="line"/>
+      <point x="-169" y="-151" type="line"/>
+      <point x="-166" y="-153" type="line"/>
+      <point x="-131" y="-161" type="line"/>
+      <point x="-83" y="-176" type="line"/>
+      <point x="-27" y="-192" type="line"/>
+      <point x="37" y="-199" type="line"/>
+      <point x="95" y="-186" type="line"/>
+      <point x="113" y="-178" type="line"/>
+      <point x="127" y="-167" type="line"/>
+      <point x="163" y="-123" type="line"/>
+      <point x="180" y="-40" type="line"/>
+      <point x="185" y="76" type="line"/>
+    </contour>
+  </outline>
+</glyph>

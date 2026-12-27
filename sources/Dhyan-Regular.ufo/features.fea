@@ -1,0 +1,150 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+languagesystem mlm2 dflt;
+languagesystem mlym dflt;
+
+# ==============================================================================
+# GDEF: Glyph Class Definitions (Bases, Ligatures, Combining Marks)
+# ==============================================================================
+@ML_MARKS = [uni0D4D uni0D4E ml_blwf_la];
+
+table GDEF {
+    GlyphClassDef , , @ML_MARKS, ;
+} GDEF;
+
+# ==============================================================================
+# GSUB: Modern Malayalam (Puthiya Lipi) OpenType Shaping
+# ==============================================================================
+
+# 1. Akhand & Essential Conjunct Ligatures (including legacy ZWJ Chillus)
+feature akhn {
+    script mlm2;
+    language dflt;
+        # Legacy Unicode 5.0 ZWJ Chillu sequences -> Atomic Chillus
+        sub uni0D23 uni0D4D uni200D by uni0D7A; # ൺ
+        sub uni0D28 uni0D4D uni200D by uni0D7B; # ൻ
+        sub uni0D30 uni0D4D uni200D by uni0D7C; # ർ
+        sub uni0D32 uni0D4D uni200D by uni0D7D; # ൽ
+        sub uni0D33 uni0D4D uni200D by uni0D7E; # ൾ
+        sub uni0D15 uni0D4D uni200D by uni0D7F; # ൿ
+
+        # Essential Puthiya Lipi Conjuncts
+        sub uni0D15 uni0D4D uni0D37 by ml_ksha;      # ക്ഷ
+        sub uni0D28 uni0D4D uni0D31 by ml_nta;       # ന്റ
+        sub uni0D31 uni0D4D uni0D31 by ml_rra_rra;   # റ്റ
+        sub uni0D1F uni0D4D uni0D1F by ml_tta_tta;   # ട്ട
+        sub uni0D15 uni0D4D uni0D15 by ml_kka;       # ക്ക
+        sub uni0D17 uni0D4D uni0D17 by ml_gga;       # ഗ്ഗ
+        sub uni0D19 uni0D4D uni0D19 by ml_ngnga;     # ങ്ങ
+        sub uni0D1A uni0D4D uni0D1A by ml_ccha;      # ച്ച
+        sub uni0D1E uni0D4D uni0D1E by ml_njnja;     # ഞ്ഞ
+        sub uni0D21 uni0D4D uni0D21 by ml_dda_dda;   # ഡ്ഡ
+        sub uni0D23 uni0D4D uni0D23 by ml_nnna;      # ണ്ണ
+        sub uni0D24 uni0D4D uni0D24 by ml_ttha;      # ത്ത
+        sub uni0D26 uni0D4D uni0D26 by ml_dda2;      # ദ്ദ
+        sub uni0D28 uni0D4D uni0D28 by ml_nna;       # ന്ന
+        sub uni0D2A uni0D4D uni0D2A by ml_ppa;       # പ്പ
+        sub uni0D2C uni0D4D uni0D2C by ml_bba;       # ബ്ബ
+        sub uni0D2E uni0D4D uni0D2E by ml_mma;       # മ്മ
+        sub uni0D2F uni0D4D uni0D2F by ml_yya;       # യ്യ
+        sub uni0D32 uni0D4D uni0D32 by ml_lla;       # ല്ല
+        sub uni0D33 uni0D4D uni0D33 by ml_llla;      # ള്ള
+        sub uni0D35 uni0D4D uni0D35 by ml_vva;       # വ്വ
+        sub uni0D36 uni0D4D uni0D36 by ml_shsha;     # ശ്ശ
+        sub uni0D38 uni0D4D uni0D38 by ml_ssa;       # സ്സ
+
+        # Common Heterogeneous Conjuncts
+        sub uni0D19 uni0D4D uni0D15 by ml_nka;       # ങ്ക
+        sub uni0D1E uni0D4D uni0D1A by ml_ncha;      # ഞ്ച
+        sub uni0D23 uni0D4D uni0D1F by ml_nta_retro; # ണ്ട
+        sub uni0D28 uni0D4D uni0D24 by ml_ntha;      # ന്ത
+        sub uni0D28 uni0D4D uni0D26 by ml_nda;       # ന്ദ
+        sub uni0D2E uni0D4D uni0D2A by ml_mpa;       # മ്പ
+        sub uni0D38 uni0D4D uni0D24 by ml_sta;       # സ്ത
+        sub uni0D15 uni0D4D uni0D24 by ml_kta;       # ക്ത
+        sub uni0D1C uni0D4D uni0D1E by ml_jna;       # ജ്ഞ
+        sub uni0D36 uni0D4D uni0D1A by ml_shca;      # ശ്ച
+        sub uni0D28 uni0D4D uni0D2E by ml_nma;       # ന്മ
+        sub uni0D24 uni0D4D uni0D38 by ml_tsa;       # ത്സ
+
+    script mlym;
+    language dflt;
+        sub uni0D23 uni0D4D uni200D by uni0D7A;
+        sub uni0D28 uni0D4D uni200D by uni0D7B;
+        sub uni0D30 uni0D4D uni200D by uni0D7C;
+        sub uni0D32 uni0D4D uni200D by uni0D7D;
+        sub uni0D33 uni0D4D uni200D by uni0D7E;
+        sub uni0D15 uni0D4D uni200D by uni0D7F;
+        sub uni0D15 uni0D4D uni0D37 by ml_ksha;
+        sub uni0D28 uni0D4D uni0D31 by ml_nta;
+        sub uni0D31 uni0D4D uni0D31 by ml_rra_rra;
+        sub uni0D1F uni0D4D uni0D1F by ml_tta_tta;
+        sub uni0D15 uni0D4D uni0D15 by ml_kka;
+        sub uni0D19 uni0D4D uni0D19 by ml_ngnga;
+        sub uni0D1A uni0D4D uni0D1A by ml_ccha;
+        sub uni0D1E uni0D4D uni0D1E by ml_njnja;
+        sub uni0D23 uni0D4D uni0D23 by ml_nnna;
+        sub uni0D24 uni0D4D uni0D24 by ml_ttha;
+        sub uni0D28 uni0D4D uni0D28 by ml_nna;
+        sub uni0D2A uni0D4D uni0D2A by ml_ppa;
+        sub uni0D2E uni0D4D uni0D2E by ml_mma;
+        sub uni0D32 uni0D4D uni0D32 by ml_lla;
+        sub uni0D33 uni0D4D uni0D33 by ml_llla;
+        sub uni0D35 uni0D4D uni0D35 by ml_vva;
+        sub uni0D19 uni0D4D uni0D15 by ml_nka;
+        sub uni0D1E uni0D4D uni0D1A by ml_ncha;
+        sub uni0D23 uni0D4D uni0D1F by ml_nta_retro;
+        sub uni0D28 uni0D4D uni0D24 by ml_ntha;
+        sub uni0D28 uni0D4D uni0D26 by ml_nda;
+        sub uni0D2E uni0D4D uni0D2A by ml_mpa;
+        sub uni0D38 uni0D4D uni0D24 by ml_sta;
+} akhn;
+
+# 2. Pre-base Form (Ra-vattu: ് + ര -> ്ര, reordered before base consonant by shaper)
+feature pref {
+    script mlm2;
+    language dflt;
+        sub uni0D4D uni0D30 by ml_pref_ra;
+    script mlym;
+    language dflt;
+        sub uni0D4D uni0D30 by ml_pref_ra;
+} pref;
+
+# 3. Post-base Forms (Ya-vattu ്യ and Va-vattu ്വ)
+feature pstf {
+    script mlm2;
+    language dflt;
+        sub uni0D4D uni0D2F by ml_pstf_ya;
+        sub uni0D4D uni0D35 by ml_pstf_va;
+    script mlym;
+    language dflt;
+        sub uni0D4D uni0D2F by ml_pstf_ya;
+        sub uni0D4D uni0D35 by ml_pstf_va;
+} pstf;
+
+# 4. Below-base Form (La-vattu ്ല)
+feature blwf {
+    script mlm2;
+    language dflt;
+        sub uni0D4D uni0D32 by ml_blwf_la;
+    script mlym;
+    language dflt;
+        sub uni0D4D uni0D32 by ml_blwf_la;
+} blwf;
+
+# ==============================================================================
+# GPOS: Kerning for Tight, Editorial Headline Spacing
+# ==============================================================================
+feature kern {
+    # Tighten pre-base signs slightly toward following consonants
+    pos ml_pref_ra [uni0D15 uni0D17 uni0D24 uni0D26 uni0D2A uni0D2C uni0D2D uni0D2E uni0D35 uni0D36 uni0D38] -55;
+    pos [uni0D46 uni0D47] [uni0D15 uni0D17 uni0D1A uni0D24 uni0D26 uni0D28 uni0D2A uni0D2E uni0D30 uni0D32 uni0D35 uni0D38] -30;
+
+    # Latin headline kerning pairs
+    pos A [V W Y T] -55;
+    pos [V W Y] A -55;
+    pos T [a e o u r] -45;
+    pos F [a e o] -35;
+    pos P [a e o] -30;
+    pos L [T V W Y] -50;
+} kern;

@@ -1,0 +1,66 @@
+/* ==========================================================================
+   Dhyan (ധ്യാൻ) v1.0.0 — Complete Webfont Kit
+   Style: High-Contrast Editorial Calligraphic (Malayalam Puthiya Lipi + Latin)
+   Formats: EOT, WOFF2, WOFF, TTF, OTF
+   Weights: Regular (400), Medium (500), Bold (700), ExtraBold (800)
+   License: SIL Open Font License 1.1
+   ========================================================================== */
+
+@font-face {
+  font-family: 'Dhyan';
+  src: url('../eot/Dhyan-Regular.eot');
+  src: url('../eot/Dhyan-Regular.eot?#iefix') format('embedded-opentype'),
+       url('../woff2/Dhyan-Regular.woff2') format('woff2'),
+       url('../woff/Dhyan-Regular.woff') format('woff'),
+       url('../ttf/Dhyan-Regular.ttf') format('truetype'),
+       url('../otf/Dhyan-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dhyan';
+  src: url('../eot/Dhyan-Medium.eot');
+  src: url('../eot/Dhyan-Medium.eot?#iefix') format('embedded-opentype'),
+       url('../woff2/Dhyan-Medium.woff2') format('woff2'),
+       url('../woff/Dhyan-Medium.woff') format('woff'),
+       url('../ttf/Dhyan-Medium.ttf') format('truetype'),
+       url('../otf/Dhyan-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dhyan';
+  src: url('../eot/Dhyan-Bold.eot');
+  src: url('../eot/Dhyan-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../woff2/Dhyan-Bold.woff2') format('woff2'),
+       url('../woff/Dhyan-Bold.woff') format('woff'),
+       url('../ttf/Dhyan-Bold.ttf') format('truetype'),
+       url('../otf/Dhyan-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dhyan';
+  src: url('../eot/Dhyan-ExtraBold.eot');
+  src: url('../eot/Dhyan-ExtraBold.eot?#iefix') format('embedded-opentype'),
+       url('../woff2/Dhyan-ExtraBold.woff2') format('woff2'),
+       url('../woff/Dhyan-ExtraBold.woff') format('woff'),
+       url('../ttf/Dhyan-ExtraBold.ttf') format('truetype'),
+       url('../otf/Dhyan-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+.dhyan-font {
+  font-family: 'Dhyan', serif;
+  font-feature-settings: "kern" 1, "akhn" 1, "pref" 1, "pstf" 1, "blwf" 1;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}

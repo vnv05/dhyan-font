@@ -1,0 +1,13 @@
+sources:
+  - Dhyan-Bold.ufo
+  - Dhyan-ExtraBold.ufo
+  - Dhyan-Medium.ufo
+  - Dhyan-Regular.ufo
+familyName: "Dhyan"
+outputDir: "../fonts"
+buildVariable: false
+buildStatic: true
+buildOTF: true
+buildTTF: true
+buildWebfont: true
+autohintTTF: false

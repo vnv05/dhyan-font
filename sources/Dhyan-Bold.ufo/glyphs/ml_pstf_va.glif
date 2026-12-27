@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ml_pstf_va" format="2">
+  <advance width="243"/>
+  <outline>
+    <contour>
+      <point x="219" y="215" type="line"/>
+      <point x="205" y="465" type="line"/>
+      <point x="202" y="544" type="line"/>
+      <point x="198" y="551" type="line"/>
+      <point x="188" y="554" type="line"/>
+      <point x="178" y="554" type="line"/>
+      <point x="155" y="549" type="line"/>
+      <point x="132" y="537" type="line"/>
+      <point x="122" y="530" type="line"/>
+      <point x="113" y="519" type="line"/>
+      <point x="109" y="509" type="line"/>
+      <point x="113" y="429" type="line"/>
+      <point x="127" y="180" type="line"/>
+      <point x="130" y="47" type="line"/>
+      <point x="125" y="-68" type="line"/>
+      <point x="109" y="-140" type="line"/>
+      <point x="100" y="-151" type="line"/>
+      <point x="92" y="-152" type="line"/>
+      <point x="44" y="-147" type="line"/>
+      <point x="-13" y="-132" type="line"/>
+      <point x="-63" y="-116" type="line"/>
+      <point x="-101" y="-108" type="line"/>
+      <point x="-110" y="-108" type="line"/>
+      <point x="-120" y="-109" type="line"/>
+      <point x="-138" y="-115" type="line"/>
+      <point x="-150" y="-120" type="line"/>
+      <point x="-166" y="-130" type="line"/>
+      <point x="-177" y="-141" type="line"/>
+      <point x="-181" y="-148" type="line"/>
+      <point x="-181" y="-157" type="line"/>
+      <point x="-177" y="-161" type="line"/>
+      <point x="-171" y="-164" type="line"/>
+      <point x="-137" y="-171" type="line"/>
+      <point x="-86" y="-187" type="line"/>
+      <point x="-27" y="-202" type="line"/>
+      <point x="45" y="-210" type="line"/>
+      <point x="112" y="-195" type="line"/>
+      <point x="135" y="-186" type="line"/>
+      <point x="154" y="-172" type="line"/>
+      <point x="197" y="-123" type="line"/>
+      <point x="200" y="-117" type="line"/>
+      <point x="217" y="-35" type="line"/>
+      <point x="222" y="80" type="line"/>
+    </contour>
+  </outline>
+</glyph>

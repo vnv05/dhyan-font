@@ -1,0 +1,141 @@
+{
+  "repo": "/Users/vineethnv/.gemini/antigravity/scratch/github-ready-upload/dhyan-font",
+  "passed": 33,
+  "total": 33,
+  "allPassed": true,
+  "checks": [
+    {
+      "check": "file:OFL.txt",
+      "pass": true
+    },
+    {
+      "check": "file:AUTHORS.txt",
+      "pass": true
+    },
+    {
+      "check": "file:CONTRIBUTORS.txt",
+      "pass": true
+    },
+    {
+      "check": "file:README.md",
+      "pass": true
+    },
+    {
+      "check": "file:METADATA.pb",
+      "pass": true
+    },
+    {
+      "check": "file:DESCRIPTION.en_us.html",
+      "pass": true
+    },
+    {
+      "check": "file:sources/config.yaml",
+      "pass": true
+    },
+    {
+      "check": "file:.github/workflows/build-and-qa.yml",
+      "pass": true
+    },
+    {
+      "check": "fonts/ttf present",
+      "pass": true,
+      "count": 4
+    },
+    {
+      "check": "Dhyan-Bold.ttf:fsType==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Bold.ttf:USE_TYPO_METRICS",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Bold.ttf:lineGap==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Bold.ttf:has_mlm2_GSUB",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Bold.ttf:has_OFL_name13_14",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Bold.ttf:core_malayalam_latin_cmap",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-ExtraBold.ttf:fsType==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-ExtraBold.ttf:USE_TYPO_METRICS",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-ExtraBold.ttf:lineGap==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-ExtraBold.ttf:has_mlm2_GSUB",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-ExtraBold.ttf:has_OFL_name13_14",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-ExtraBold.ttf:core_malayalam_latin_cmap",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Medium.ttf:fsType==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Medium.ttf:USE_TYPO_METRICS",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Medium.ttf:lineGap==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Medium.ttf:has_mlm2_GSUB",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Medium.ttf:has_OFL_name13_14",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Medium.ttf:core_malayalam_latin_cmap",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Regular.ttf:fsType==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Regular.ttf:USE_TYPO_METRICS",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Regular.ttf:lineGap==0",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Regular.ttf:has_mlm2_GSUB",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Regular.ttf:has_OFL_name13_14",
+      "pass": true
+    },
+    {
+      "check": "Dhyan-Regular.ttf:core_malayalam_latin_cmap",
+      "pass": true
+    }
+  ]
+}

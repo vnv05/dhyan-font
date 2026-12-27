@@ -1,0 +1,4 @@
+# This is the list of people who have contributed to this project.
+# Names should be added to this file as: Name <email address>
+
+The Dhyan Project Authors
