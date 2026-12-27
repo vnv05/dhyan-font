@@ -1,4 +1,4 @@
 # This is the official list of project authors for copyright purposes.
-# Names should be added to this file as: Name or Organization <email address>
+# Names should be added to this file as: Vineeth NV  <cybercosmics@gmail.com>
 
 The Dhyan Project Authors (https://github.com/vnv05/dhyan-font)
